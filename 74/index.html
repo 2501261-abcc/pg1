@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <script defer src="js/script.js" type="text/javascript" charset="UTF-8"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>体重管理アプリ</title>
+
+</head>
+<body>
+
+  <div class="container">
+    <h1>体重管理</h1>
+
+    <div class="current-weight">
+      <p>最新の体重</p>
+      <h2 id="currentWeight">-- kg</h2>
+    </div>
+
+    <form id="weight-form">
+      <input type="date" id="date" required>
+      <input type="number" id="weight" step="0.1" placeholder="体重 (kg)" required>
+      <button type="submit">記録する</button>
+    </form>
+
+    <h3>記録一覧</h3>
+    <ul id="weight-list"></ul>
+  </div>
+</body>
+</html>
